@@ -14,4 +14,4 @@ You can access all project files (Manual Testing, API Testing, Automation Script
 * **Automation:** Automated test scripts.
 
 ## 👥 Team Members
-* **Ziad Emad El Din** (Team Leade) [rana medhat shawky , shihabeldeen emad ]
+* **Ziad Emad El Din** (Team Leader) [rana medhat shawky , shihabeldeen emad ]
